@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "896236724341",
+    "project_id": "travellerlogincs1024",
+    "storage_bucket": "travellerlogincs1024.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896236724341:android:88b5d62bc004b7e3e4183c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhnbP11Bht8q3aLLrvXLCOROhVHCOJ8NA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
